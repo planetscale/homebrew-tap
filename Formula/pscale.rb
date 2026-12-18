@@ -5,15 +5,15 @@
 class Pscale < Formula
   desc "The PlanetScale CLI"
   homepage "https://planetscale.com/"
-  version "0.366.0"
+  version "0.367.0"
   license "Apache 2.0"
 
   depends_on "mysql" => :optional
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/planetscale/cli/releases/download/v0.366.0/pscale_0.366.0_macOS_amd64.tar.gz"
-      sha256 "8ae14a9ab2d52d0a7aa8b962a5717b08afceb11f5476fa6887355a244d9c3a11"
+      url "https://github.com/planetscale/cli/releases/download/v0.367.0/pscale_0.367.0_macOS_amd64.tar.gz"
+      sha256 "84b1f9f47c06bc8a0ec9d1f7689bb86e9237711e2bab9fbab785bbd4aae67a31"
 
       define_method(:install) do
         bin.install "pscale"
@@ -23,8 +23,8 @@ class Pscale < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/planetscale/cli/releases/download/v0.366.0/pscale_0.366.0_macOS_arm64.tar.gz"
-      sha256 "a7f779abc6899ad0e1bbde0cb32bf8ef9f02c5e55a95c6fa6c194b14470e9fe8"
+      url "https://github.com/planetscale/cli/releases/download/v0.367.0/pscale_0.367.0_macOS_arm64.tar.gz"
+      sha256 "657b35ab039f1c0d31058d2a85f1a6f3cb86f957d7d4e8eb40a4569cc6ce5f2d"
 
       define_method(:install) do
         bin.install "pscale"
@@ -37,8 +37,8 @@ class Pscale < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/planetscale/cli/releases/download/v0.366.0/pscale_0.366.0_linux_amd64.tar.gz"
-      sha256 "a1849b7563dc041389f9c9f398fc636801e287527245a9783425835cae479c23"
+      url "https://github.com/planetscale/cli/releases/download/v0.367.0/pscale_0.367.0_linux_amd64.tar.gz"
+      sha256 "5c697517aaa46679cb8528da6a022a21c39dee1d12892bf58b9948b85ec7e9d2"
       define_method(:install) do
         bin.install "pscale"
         bash_completion.install "completions/pscale.bash" => "pscale"
@@ -47,8 +47,8 @@ class Pscale < Formula
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/planetscale/cli/releases/download/v0.366.0/pscale_0.366.0_linux_arm.tar.gz"
-      sha256 "39644b7c268c9a3a67de196104b5210410c5407b2423fceaac1a4ff0055e73c4"
+      url "https://github.com/planetscale/cli/releases/download/v0.367.0/pscale_0.367.0_linux_arm.tar.gz"
+      sha256 "8bbf8260145927c514c79a705243f32e10e0b8c75c5b809d49e295b325050efc"
       define_method(:install) do
         bin.install "pscale"
         bash_completion.install "completions/pscale.bash" => "pscale"
@@ -57,8 +57,8 @@ class Pscale < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/planetscale/cli/releases/download/v0.366.0/pscale_0.366.0_linux_arm64.tar.gz"
-      sha256 "319858268d61a1ba2fde082c1f5a5fb2423674d98cbdeb867e418b84cb3fa0b2"
+      url "https://github.com/planetscale/cli/releases/download/v0.367.0/pscale_0.367.0_linux_arm64.tar.gz"
+      sha256 "5ed1eeb027da0c3b2d2d666be8a6fc81103afd58d471d40c53c0b60896700d3c"
       define_method(:install) do
         bin.install "pscale"
         bash_completion.install "completions/pscale.bash" => "pscale"
